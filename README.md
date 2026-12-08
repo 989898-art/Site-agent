@@ -17,6 +17,9 @@ python agent.py “Make a website for a small bakery called Sunrise Bakes that s
 
 5. Type y to approve each file. Then open index.html to see your site.
 
+## Demo
+
+Example site built with SiteBaker: [Cafe demo](https://989898-art.github.io/Cafe-demo/)
 
 ## Safety
 
